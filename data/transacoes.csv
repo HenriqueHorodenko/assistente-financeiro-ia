@@ -1,0 +1,18 @@
+data,descricao,categoria,valor,tipo
+2026-06-01,Salário,Renda,5200.00,entrada
+2026-06-02,Aluguel,Moradia,-1500.00,saida
+2026-06-03,Supermercado Pão de Açúcar,Alimentação,-420.30,saida
+2026-06-05,Uber,Transporte,-38.90,saida
+2026-06-06,Netflix,Assinaturas,-39.90,saida
+2026-06-07,Spotify,Assinaturas,-21.90,saida
+2026-06-10,Restaurante,Alimentação,-135.00,saida
+2026-06-12,Farmácia,Saúde,-89.50,saida
+2026-06-15,Academia,Saúde,-150.00,saida
+2026-06-18,Ifood,Alimentação,-67.80,saida
+2026-06-20,Posto de gasolina,Transporte,-210.00,saida
+2026-06-22,Loja de roupas,Vestuário,-320.00,saida
+2026-06-25,Conta de luz,Moradia,-180.40,saida
+2026-06-25,Conta de água,Moradia,-95.20,saida
+2026-06-28,Aporte CDB,Investimento,-500.00,saida
+2026-06-28,Aporte Tesouro Selic,Investimento,-300.00,saida
+2026-06-30,Cinema,Lazer,-60.00,saida

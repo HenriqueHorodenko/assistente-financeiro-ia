@@ -1,0 +1,26 @@
+{
+  "nome": "Cliente Exemplo",
+  "idade": 29,
+  "profissao": "Analista de Marketing",
+  "renda_mensal": 5200.00,
+  "perfil_risco": "moderado",
+  "objetivos": [
+    {
+      "nome": "Reserva de emergência",
+      "valor_alvo": 15000.00,
+      "valor_atual": 6200.00,
+      "prazo_meses": 8
+    },
+    {
+      "nome": "Viagem internacional",
+      "valor_alvo": 8000.00,
+      "valor_atual": 1800.00,
+      "prazo_meses": 10
+    }
+  ],
+  "investimentos_atuais": [
+    { "produto": "Tesouro Selic", "valor": 3200.00 },
+    { "produto": "CDB 110% CDI", "valor": 2500.00 }
+  ],
+  "conhecimento_financeiro": "básico"
+}

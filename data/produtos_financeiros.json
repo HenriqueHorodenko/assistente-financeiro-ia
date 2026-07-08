@@ -1,0 +1,34 @@
+[
+  {
+    "nome": "Tesouro Selic",
+    "tipo": "renda_fixa",
+    "risco": "baixo",
+    "liquidez": "diária",
+    "indicado_para": ["reserva de emergência", "perfil conservador", "perfil moderado"],
+    "descricao": "Título público pós-fixado, rende próximo à taxa Selic, ideal para reserva de emergência pela alta liquidez."
+  },
+  {
+    "nome": "CDB 110% CDI",
+    "tipo": "renda_fixa",
+    "risco": "baixo",
+    "liquidez": "no vencimento",
+    "indicado_para": ["objetivos de médio prazo", "perfil moderado"],
+    "descricao": "Certificado de Depósito Bancário com rentabilidade atrelada ao CDI, garantido pelo FGC até o limite legal."
+  },
+  {
+    "nome": "Fundo Multimercado",
+    "tipo": "renda_variavel",
+    "risco": "médio",
+    "liquidez": "D+30",
+    "indicado_para": ["perfil moderado", "perfil arrojado", "diversificação"],
+    "descricao": "Fundo que combina diferentes classes de ativos buscando retorno acima do CDI, com oscilação moderada."
+  },
+  {
+    "nome": "Ações (ETF de índice)",
+    "tipo": "renda_variavel",
+    "risco": "alto",
+    "liquidez": "diária (pregão)",
+    "indicado_para": ["perfil arrojado", "longo prazo"],
+    "descricao": "Fundo de índice que replica uma cesta de ações, indicado para objetivos de longo prazo e maior tolerância a risco."
+  }
+]
